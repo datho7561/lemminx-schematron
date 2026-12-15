@@ -9,15 +9,14 @@
 *******************************************************************************/
 package com.github.datho7561.schematron;
 
+import com.github.datho7561.common.ContentModelManagerManager;
 import org.eclipse.lemminx.extensions.contentmodel.model.ContentModelProvider;
 import org.eclipse.lemminx.services.extensions.IXMLExtension;
 import org.eclipse.lemminx.services.extensions.XMLExtensionsRegistry;
 import org.eclipse.lemminx.services.extensions.diagnostics.IDiagnosticsParticipant;
 import org.eclipse.lemminx.services.extensions.save.ISaveContext;
-import org.eclipse.lsp4j.InitializeParams;
 import org.eclipse.lemminx.uriresolver.URIResolverExtension;
-
-import com.github.datho7561.common.ContentModelManagerManager;
+import org.eclipse.lsp4j.InitializeParams;
 
 /**
  * Schematron extension. It supports:
@@ -35,7 +34,7 @@ public class SchematronPlugin implements IXMLExtension {
 
 	@Override
 	public void doSave(ISaveContext context) {
-		context.collectDocumentToValidate(document -> true);
+		context.refreshDiagnostics(document -> true);
 	}
 
 	@Override
