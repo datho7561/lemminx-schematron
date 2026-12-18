@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0](https://github.com/datho7561/lemminx-schematron/milestone/3?closed=1) - 18 December, 2026
+- Update LemMinX to 0.40.0
+  - LemMinX 0.40.0 has breaking API changes. It shipped as a part of vscode-xml 0.30.0 .
+  - As a result, vscode-xml versions 0.30.0 or newer break previously released versions of the Schematron VS Code extension.
+  - Furthermore, version 0.3.0 of the Schematron VS Code extension requires vscode-xml 0.30.0 or newer.
+- Update SchXslt Java bindings to 4.0.3
+- Update Saxon-HE to 13.1
+- Set VS Code 1.91.0 or newer as a requirement for the VS Code extension
+  - This is the same version that vscode-xml requires
+- Switch to trusted publishing for the VS Code extension
+- In the release job, publish the `.jar` to the "Releases" tab
+
 ## [0.2.0](https://github.com/datho7561/lemminx-schematron/milestone/2?closed=1) - 3 April, 2025
 
 - Require Java 17
