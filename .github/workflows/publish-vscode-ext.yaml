@@ -5,10 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Set up Node 20
+      - name: Set up Node 22
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
       - name: Set up JDK 17 for x64
         uses: actions/setup-java@v4
         with:
@@ -26,10 +26,10 @@ jobs:
         run: vsce package
       - name: Publish to VS Code Marketplace
         working-directory: "vscode-schematron"
-        run: 'vsce publish -p ${{ secrets.VSCE_TOKEN }} --packagePath *.vsix'
+        run: 'vsce publish --oidc --packagePath *.vsix'
       - name: Publish to OpenVSX
         working-directory: "vscode-schematron"
-        run: 'ovsx publish -p ${{ secrets.OVSX_TOKEN }} --packagePath *.vsix'
+        run: 'ovsx publish --trusted-publishing --packagePath *.vsix'
       - name: Prepare Environment Variables
         run: |
           echo "EXT_VERSION=$(cat vscode-schematron/package.json | jq -r .version)" >> $GITHUB_ENV
