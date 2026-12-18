@@ -15,7 +15,7 @@
     "url": "https://github.com/datho7561/lemminx-schematron"
   },
   "engines": {
-    "vscode": "^1.97.0"
+    "vscode": "^1.91.0"
   },
   "categories": [
     "Other"
@@ -55,7 +55,7 @@
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.7",
     "@types/node": "22.x",
-    "@types/vscode": "^1.97.0",
+    "@types/vscode": "~1.91.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^3.1.0",
     "eslint": "^10.9.1",
