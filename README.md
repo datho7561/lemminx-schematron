@@ -1,4 +1,8 @@
-# What is this?
+# lemminx-schematron
+
+[![Latest release available on the Release tab](https://img.shields.io/github/v/release/datho7561/lemminx-schematron)](https://github.com/datho7561/lemminx-schematron/releases)
+[![Available on VS Code Marketplace](https://img.shields.io/badge/Available%20on-VS%20Code%20Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=datho7561.vscode-lemminx-schematron)
+[![Available on OpenVSX](https://img.shields.io/badge/Available%20on-OpenVSX-purple?logo=openvsx)](https://open-vsx.org/extension/datho7561/vscode-lemminx-schematron)
 
 This is a proof of concept for a [Schematron](https://schematron.com/) extension to the [LemMinX](https://www.github.com/eclipse/lemminx) XML language server.
 
@@ -17,10 +21,11 @@ and [OpenVSX](https://open-vsx.org/extension/datho7561/vscode-lemminx-schematron
 
 ### Other Clients
 
-1. Download the LemMinX uber `.jar` from [lemminx's maven repo](https://repo.eclipse.org/content/repositories/lemminx-releases/org/eclipse/lemminx/org.eclipse.lemminx/0.30.0/org.eclipse.lemminx-0.30.0-uber.jar).
-   (If there is a newer version of lemminx than 0.30.0, replace the number in the URL to get it).
-   Put it somewhere meaningful and memorable.
-2. Build the LemMinX Schematron extension. Put the built `.jar` somewhere meaningful and memorable. See [Building lemminx extension](#lemminx-extension)
+1. Download the LemMinX uber `.jar` from [lemminx's maven repo](https://repo.eclipse.org/content/repositories/lemminx-releases/org/eclipse/lemminx/org.eclipse.lemminx/0.40.0/org.eclipse.lemminx-0.40.0-uber.jar).
+   Version ^0.40.0 is needed as a result of API changes in lemminx.
+   (If there is a newer version of lemminx than 0.40.0, replace the number in the URL to get it).
+   Put the jar somewhere meaningful and memorable.
+2. Build the LemMinX Schematron extension `.jar` (or for 0.3.0+ download it from the GitHub Release tab). Put the built `.jar` somewhere meaningful and memorable. See [Building lemminx extension](#lemminx-extension)
 3. Setup LemMinX according to the instructions of your editor.
   Note that you cannot use the binary build of LemMinX, since the binary cannot be extended dynamically.
   When you get to the part in the setup instructions where you specify the command to launch the language server, move on to step 4.

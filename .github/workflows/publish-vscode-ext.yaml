@@ -41,3 +41,4 @@ jobs:
           draft: true
           files: |
             vscode-schematron/*.vsix
+            lemminx-schematron/target/lemminx-schematron-*.jar

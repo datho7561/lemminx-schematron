@@ -38,8 +38,8 @@
   },
   "scripts": {
     "vscode:prepublish": "npm run package && npm run jars",
-    "jars": "mvn package -f ../lemminx-schematron && mv ../lemminx-schematron/target/lemminx-schematron*.jar jars/lemminx-schematron.jar",
-    "fast-jars": "mvn package -q -DskipTests -f ../lemminx-schematron && mv ../lemminx-schematron/target/lemminx-schematron*.jar jars/lemminx-schematron.jar",
+    "jars": "mvn package -f ../lemminx-schematron && cp ../lemminx-schematron/target/lemminx-schematron*.jar jars/lemminx-schematron.jar",
+    "fast-jars": "mvn package -q -DskipTests -f ../lemminx-schematron && cp ../lemminx-schematron/target/lemminx-schematron*.jar jars/lemminx-schematron.jar",
     "compile": "npm run lint",
     "watch": "npm-run-all -p watch:*",
     "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
