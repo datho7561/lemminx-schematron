@@ -1,8 +1,12 @@
 # VS Code Lemminx Schematron
 
+[![Latest release available on the Release tab](https://img.shields.io/github/v/release/datho7561/lemminx-schematron)](https://github.com/datho7561/lemminx-schematron/releases)
+[![Available on VS Code Marketplace](https://img.shields.io/badge/Available%20on-VS%20Code%20Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=datho7561.vscode-lemminx-schematron)
+[![Available on OpenVSX](https://img.shields.io/badge/Available%20on-OpenVSX-purple?logo=openvsx)](https://open-vsx.org/extension/datho7561/vscode-lemminx-schematron)
+
 This extension extends Red Hat's vscode-xml with support for validating against Schematron schemas.
 
-Under the hood, it uses schxslt and Saxon-HE in order to perform validation.
+Under the hood, it uses SchXslt and Saxon-HE in order to perform validation.
 
 This is a proof of concept; it's not supported in any capacity, nor is it official in any capacity.
 
@@ -66,8 +70,8 @@ This means that you get validation and completion while editing your Schematron 
 
 ## Requirements
 
-- Red Hat's vscode-xml extension
-- Java 17 or newer (it doesn't work with the binary mode)
+- Red Hat's vscode-xml extension, 0.30.0 or newer
+- Java 17 or newer (it doesn't work with vscode-xml's binary mode)
 
 ## Known Issues
 
